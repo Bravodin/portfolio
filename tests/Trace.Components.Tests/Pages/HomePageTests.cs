@@ -128,7 +128,7 @@ public sealed class HomePageTests : BunitContext
         Assert.Equal(3, deep.QuerySelectorAll(".case-decisions li").Length);
         Assert.Equal(["Ionic 3 · 2016"], deep.QuerySelectorAll(".case-before .case-lane-title").Select(t => t.TextContent));
         Assert.Equal(["iOS", "Android"], deep.QuerySelectorAll(".case-after .case-lane-title").Select(t => t.TextContent));
-        Assert.Contains("30 de novembro de 2026", deep.TextContent, StringComparison.Ordinal);
+        Assert.Contains("previsto para o início de 2027", deep.TextContent, StringComparison.Ordinal);
     }
 
     [Fact]
