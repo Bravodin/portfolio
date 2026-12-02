@@ -164,6 +164,21 @@
       "caption": null
     },
     {
+      "id": "case-payments-lab",
+      "file": "projects/case-payments-lab.png",
+      "category": "projects",
+      "featured": false,
+      "focalPoint": { "x": 0.5, "y": 0.4 },
+      "date": "2026-12",
+      "credit": null,
+      "alt": {
+        "pt-BR": "Dashboard executivo do Payments Lab: resumo dos últimos 30 dias, cartões de KPI (volume pago, pedidos pagos, ticket médio, conversão, aprovação) e um gráfico de barras do volume pago por dia com a linha da taxa de aprovação",
+        "en": "Payments Lab executive dashboard: a summary of the last 30 days, KPI cards (paid volume, paid orders, average ticket, conversion, approval) and a bar chart of paid volume per day with the approval rate line",
+        "es": "Dashboard ejecutivo de Payments Lab: resumen de los últimos 30 días, tarjetas de KPI (volumen pagado, pedidos pagados, ticket promedio, conversión, aprobación) y un gráfico de barras del volumen pagado por día con la línea de la tasa de aprobación"
+      },
+      "caption": null
+    },
+    {
       "id": "case-swan-race",
       "file": "projects/case-swan-race.png",
       "category": "projects",

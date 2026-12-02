@@ -211,7 +211,7 @@ public sealed class HomePageTests : BunitContext
         Assert.Equal("Estudos de caso", cut.Find("#cases-title").TextContent);
 
         var cards = cut.FindAll(".case-card");
-        Assert.Equal(["case-swan-race", "case-erp-mock", "case-loja-mock", "case-alexa-claude", "case-sqlite-merge-tool"], cards.Select(c => c.Id));
+        Assert.Equal(["case-payments-lab", "case-swan-race", "case-erp-mock", "case-loja-mock", "case-alexa-claude", "case-sqlite-merge-tool"], cards.Select(c => c.Id));
         Assert.All(cards, card =>
         {
             Assert.False(string.IsNullOrWhiteSpace(card.QuerySelector("picture.case-thumb img")!.GetAttribute("alt")));

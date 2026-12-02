@@ -176,6 +176,19 @@ Source: Manuel, 2026-11-25, and the game repository (github.com/schlupfwerk/schl
 | Status | Windows alpha 0.0.5 published (GitHub release `v0.0.5-alpha`) | 2026-11-25 |
 | Release pipeline | a `v*` tag runs GitHub Actions: export, zip with licenses, release | `.github/workflows/release-windows.yml`, first green run 2026-11-25 |
 
+### 6.0.2 Case study: Payments Lab
+
+Source: Manuel, 2026-12-02 ("my new AI/LLM project"), and the repository README (github.com/Bravodin/payments-lab). A personal study project; the Service Log, Recruiter Mode and CV don't mention it until he decides. The thumbnail is the live executive dashboard (lojinha.manuelbravo.com.br/dashboard.html, 2026-12-02), whose history is mostly synthetic demo data, so its numbers are not quoted anywhere.
+
+| Fact | Value | Where it comes from |
+|---|---|---|
+| Services | Sales, Payments and Analytics APIs in .NET 10 on AKS, talking only through Azure Service Bus | README, "Arquitetura" |
+| AI agents | two in Microsoft Foundry: `payments-support` (customer) and `payments-analyst` (manager); no LLM connects to the database, tools go through API Management | README, ADR 0019 |
+| "The database calculates, the LLM explains" | evaluation fails an answer that cites a number no tool returned | README, ADR 0018 |
+| Agent release gate | pipeline publishes a candidate, runs evaluation cases (rules + LLM judge), then publishes the official agent | README, ADR 0015 and 0016 |
+| Idempotency test | 20 requests on two API instances, one charge (real SQL Server, Testcontainers) | README, "Testes" |
+| Automated tests | 170 (not quoted on the site yet) | README, "Testes", 2026-12-02 |
+
 ## 6.1 Media
 
 All photos are listed in [`content/media/gallery.json`](../../content/media/gallery.json): file, category, focal point, credit, and `alt` + caption in the 3 languages. To add more photos, see [`content/media/README.md`](../../content/media/README.md).

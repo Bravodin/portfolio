@@ -1,5 +1,19 @@
 [
   {
+    "id": "payments-lab",
+    "title": "Payments Lab · agentes de IA + pagos",
+    "period": "2026",
+    "summary": "Una plataforma de pagos de estudio, 100 % en Azure: APIs de Ventas y Pagos en .NET 10 sobre AKS, que solo se comunican por Service Bus, más un dashboard ejecutivo y dos chatbots de IA en Microsoft Foundry, uno para el cliente y otro para el gerente.",
+    "highlights": [
+      "Ningún LLM se conecta a la base de datos: los agentes llaman herramientas OpenAPI a través de API Management, y solo las APIs consultan Azure SQL. Cada agente tiene el acceso mínimo que su público necesita.",
+      "La base de datos calcula, el LLM explica: el pipeline publica un agente candidato, ejecuta los casos de evaluación (reglas y un LLM como juez) y solo entonces publica el oficial; una respuesta que cita un número que no vino de una herramienta no pasa.",
+      "Nunca cobrar dos veces: un índice único decide quién llegó primero, y pruebas con SQL Server y Service Bus reales (Testcontainers) muestran 20 solicitudes en dos instancias de la API generando un solo cobro."
+    ],
+    "tech": [".NET 10", "Microsoft Foundry", "Azure API Management", "AKS", "Azure Service Bus", "Azure SQL", "Bicep", "OpenTelemetry", "Testcontainers", "Azure Pipelines"],
+    "repo": "https://github.com/Bravodin/payments-lab",
+    "photo": "case-payments-lab"
+  },
+  {
     "id": "swan-race",
     "title": "Swan Race · Schlupfwerk",
     "period": "2026",
