@@ -178,7 +178,7 @@ Source: Manuel, 2026-11-25, and the game repository (github.com/schlupfwerk/schl
 
 ### 6.0.2 Case study: Payments Lab
 
-Source: Manuel, 2026-12-02 ("my new AI/LLM project"), and the repository README (github.com/Bravodin/payments-lab). A personal study project; the Service Log, Recruiter Mode and CV don't mention it until he decides. The thumbnail is the live executive dashboard (lojinha.manuelbravo.com.br/dashboard.html, 2026-12-02), whose history is mostly synthetic demo data, so its numbers are not quoted anywhere.
+Source: Manuel, 2026-12-02 ("my new AI/LLM project"), and the repository README (github.com/Bravodin/payments-lab). A personal study project; the Service Log, Recruiter Mode and CV don't mention it until he decides. The thumbnail is the live executive dashboard with the analyst agent answering "why did sales go up in the last 30 days?" (lojinha.manuelbravo.com.br/dashboard.html, 2026-12-02), whose history is mostly synthetic demo data, so its numbers are not quoted anywhere.
 
 | Fact | Value | Where it comes from |
 |---|---|---|

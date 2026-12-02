@@ -168,13 +168,13 @@
       "file": "projects/case-payments-lab.png",
       "category": "projects",
       "featured": false,
-      "focalPoint": { "x": 0.5, "y": 0.4 },
+      "focalPoint": { "x": 0.7, "y": 0.4 },
       "date": "2026-12",
       "credit": null,
       "alt": {
-        "pt-BR": "Dashboard executivo do Payments Lab: resumo dos últimos 30 dias, cartões de KPI (volume pago, pedidos pagos, ticket médio, conversão, aprovação) e um gráfico de barras do volume pago por dia com a linha da taxa de aprovação",
-        "en": "Payments Lab executive dashboard: a summary of the last 30 days, KPI cards (paid volume, paid orders, average ticket, conversion, approval) and a bar chart of paid volume per day with the approval rate line",
-        "es": "Dashboard ejecutivo de Payments Lab: resumen de los últimos 30 días, tarjetas de KPI (volumen pagado, pedidos pagados, ticket promedio, conversión, aprobación) y un gráfico de barras del volumen pagado por día con la línea de la tasa de aprobación"
+        "pt-BR": "Dashboard executivo do Payments Lab com o chat do agente analista aberto à direita: à pergunta sobre por que as vendas subiram nos últimos 30 dias, ele responde com os números do Analytics (mais pedidos, ticket médio, produto que mais contribuiu); à esquerda, cartões de KPI e o gráfico de volume pago por dia",
+        "en": "Payments Lab executive dashboard with the analyst agent chat open on the right: asked why sales went up in the last 30 days, it answers with the numbers from Analytics (more orders, average ticket, top contributing product); on the left, KPI cards and the paid volume per day chart",
+        "es": "Dashboard ejecutivo de Payments Lab con el chat del agente analista abierto a la derecha: ante la pregunta de por qué subieron las ventas en los últimos 30 días, responde con los números de Analytics (más pedidos, ticket promedio, producto que más contribuyó); a la izquierda, tarjetas de KPI y el gráfico de volumen pagado por día"
       },
       "caption": null
     },
