@@ -17,7 +17,7 @@
     "id": "swan-race",
     "title": "Swan Race · Schlupfwerk",
     "period": "2026",
-    "summary": "As Founder & Game Developer of Schlupfwerk, my indie game studio, I make Swan Race: a free, open-source 3D racing game for the whole family, built with Godot. The Windows alpha is already out.",
+    "summary": "As Founder & Game Developer of Schlupfwerk, my indie game studio, I make Swan Race: a free, open-source 3D racing game for the whole family, built with Godot. It is already available to download on Android (Google Play), Windows and Linux, and keeps getting better.",
     "highlights": [
       "The track, scenery, characters and music are generated in code: on top of the Godot engine, the game takes about 200 KB.",
       "The 11 rivals are AI bots that produce the same commands as a player and follow the same physics, no cheating; the difficulty draws each one's skill.",
